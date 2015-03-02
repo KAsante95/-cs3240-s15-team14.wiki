@@ -3,9 +3,6 @@
 
 ### Team Members ##
 * Michael Salinas - mas5hs
-* Anthony Uitz - aru5mf
+* [[Anthony Uitz - aru5mf|Anthony's Page]]
 * Kwame Asante - ka3uf
 * John Herman - jmh2bj
-
-
-       this is code
