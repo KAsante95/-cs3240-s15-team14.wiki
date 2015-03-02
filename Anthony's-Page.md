@@ -15,7 +15,7 @@
 
 ## Random comments
 
-I hope ([GitHub](https://github.com/)) gives my educational account soon. 
+I hope [GitHub](https://github.com/) gives my educational account soon. 
 
 Click [[Here|Home]] to go to the home page!
 
