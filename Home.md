@@ -2,7 +2,7 @@
 
 
 ### Team Members ##
-* Michael Salinas - mas5hs
+* [[Michael Salinas - mas5hs|Michael's wiki]]
 * [[Anthony Uitz - aru5mf|Anthony's Page]]
 * Kwame Asante - ka3uf
-* [[John Herman - jmh2bj|John]]
+* John Herman - jmh2bj
