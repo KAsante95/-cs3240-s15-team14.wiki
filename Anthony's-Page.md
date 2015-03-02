@@ -17,6 +17,6 @@
 
 I hope ([GitHub](https://github.com/)) gives my educational account soon. 
 
-Click [[Here|Main]]
+Click [[Here|Home]] to go to the home page!
 
 
