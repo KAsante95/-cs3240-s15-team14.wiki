@@ -2,6 +2,7 @@
 
 
 ## Team is composed of:
+
 + Michael Salinas - mas5hs
 + Anthony Uitz - aru5mf
 + Kwame Asante - ka3uf
