@@ -1,7 +1,7 @@
-# Welcome to the -cs3240-s15-team14 wiki!
+# Welcome to the -cs3240-s15-team14 wiki! #
 
 
-## Team is composed of:
+## Team is composed of: ##
 
 + Michael Salinas - mas5hs
 + Anthony Uitz - aru5mf
@@ -9,4 +9,4 @@
 + John Herman - jmh2bj
 
 
-    this is code
+       this is code
