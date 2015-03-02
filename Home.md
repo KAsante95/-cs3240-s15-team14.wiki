@@ -5,7 +5,7 @@
 + Michael Salinas - mas5hs
 + Anthony Uitz - aru5mf
 + Kwame Asante - ka3uf
-+ John Herman - jmh2bj
++ John Herman - jmh2bj   
 
 
     print("Hello World")
